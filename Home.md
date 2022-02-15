@@ -1,6 +1,7 @@
 ## Emprendimiento
 Por: Juan Pérez
 Colegio: Fé y Alegría Aures.
+
 Formulación de la situación problema.
 
 
