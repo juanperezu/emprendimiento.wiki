@@ -1,0 +1,1 @@
+Nombre, Misión , Visión. lema, slogan, Logo
